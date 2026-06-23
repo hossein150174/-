@@ -1,0 +1,6 @@
+{
+  "name": "Papeli Vocational School",
+  "description": "پلتفرم جامع هنرستان پاپلی خلعت بری شامل پنل هنرجویان، هنرآموزان و مدیریت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
